@@ -180,7 +180,7 @@ p { margin: 0 0 1rem; }
   transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease), background 0.2s;
 }
 .btn:hover { transform: translateY(-2px); }
-.btn-primary { background: var(--accent); box-shadow: 4px 4px 0 var(--ink); }
+.btn-primary { background: var(--accent); color: var(--ink); box-shadow: 4px 4px 0 var(--ink); }
 .btn-primary:hover { box-shadow: 6px 6px 0 var(--ink); }
 .btn-ghost { background: transparent; }
 .btn-ghost:hover { background: var(--ink); color: var(--accent); }
@@ -663,12 +663,23 @@ p { margin: 0 0 1rem; }
   border-top: 1px solid #ffffff1a;
   padding: clamp(2.4rem, 5vw, 3.6rem) 0;
 }
-.streak-inner { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 1rem; }
 .streak-band .kicker { color: var(--accent); margin: 0; }
-.dev-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; width: 100%; align-items: center; }
-.dev-grid a { display: block; max-width: 100%; border-radius: 8px; overflow: hidden; box-shadow: 0 12px 32px #0006; transition: transform 0.25s var(--ease); }
-.dev-grid a:hover { transform: translateY(-3px); }
-.dev-grid img { display: block; width: 100%; height: auto; }
+.dev-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.7rem;
+  max-width: 520px;
+  margin-inline: auto;
+  padding: clamp(1.8rem, 4vw, 2.8rem);
+  background: #0a1210;
+  border: 1px solid #ffffff24;
+  border-radius: var(--radius);
+  box-shadow: 8px 8px 0 var(--accent);
+}
+.dev-avatar { width: 64px; height: 64px; border-radius: 15px; }
+.dev-name { font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: 0.5rem; }
 
 .site-footer { background: var(--ink); color: #f2eee8; padding: 2.4rem 0; }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.2rem; }
@@ -683,7 +694,7 @@ p { margin: 0 0 1rem; }
 @media (max-width: 1000px) {
   .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(240px, 0.8fr); }
   .cards-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .style-grid, .install-hero, .dev-grid { grid-template-columns: 1fr; }
+  .style-grid, .install-hero { grid-template-columns: 1fr; }
   .workflow-detail { grid-template-columns: 1fr; }
   .wf-detail-meta { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; padding-top: 1rem; grid-template-columns: auto 1fr; align-items: baseline; }
   .wf-detail-meta .meta-title { margin-top: 0; }

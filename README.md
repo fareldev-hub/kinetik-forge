@@ -1,29 +1,26 @@
-
 <div align="center">
 
-<img src="icon-theme.svg" width="100" alt="Kinetik Forge" />
+<img src="icon-theme.svg" width="104" alt="Kinetik Forge" />
 
 # KINETIK FORGE
 
-### KREASI. GERAKAN. DAMPAK.
+**KREASI. GERAKAN. DAMPAK.**
 
-**Ubah ide menjadi video promosi sinematik.**
-
-Skill Claude untuk membuat video promosi yang profesional, menarik, dan berkualitas tinggi — tanpa harus memulai semuanya dari nol.
+Ubah ide menjadi video promosi sinematik — tanpa harus memulai semuanya dari nol.
 
 <br/>
 
-<a href="https://fareldev-hub.github.io/kinetik-forge/">
-  <img src="https://img.shields.io/badge/KLIK%20UNTUK%20JELAJAHI%20KINETIK%20FORGE-D5F45C?style=for-the-badge&logo=githubpages&logoColor=101510" alt="Jelajahi Kinetik Forge"/>
-</a>
+[![Jelajahi Kinetik Forge](https://img.shields.io/badge/KLIK%20UNTUK%20JELAJAHI%20KINETIK%20FORGE-D5F45C?style=for-the-badge&logo=githubpages&logoColor=101510)](https://fareldev-hub.github.io/kinetik-forge/)
 
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/DIDUKUNG%20OLEH-Claude.Ai-CC9B7A?style=flat-square" />
-<img src="https://img.shields.io/badge/DESAIN-BERBASIS%20MOTION-D5F45C?style=flat-square" />
-<img src="https://img.shields.io/badge/ALUR%20KERJA-KREATIF-8A9BFF?style=flat-square" />
+![Claude.Ai](https://img.shields.io/badge/DIDUKUNG%20OLEH-Claude.Ai-CC9B7A?style=flat-square)
+![Motion](https://img.shields.io/badge/DESAIN-BERBASIS%20MOTION-D5F45C?style=flat-square)
+![Alur Kerja](https://img.shields.io/badge/ALUR%20KERJA-KREATIF-8A9BFF?style=flat-square)
 
 </div>
+
+---
 
 <div align="center">
 
@@ -62,11 +59,8 @@ Demo aplikasi, presentasi produk, tampilan antarmuka yang menarik, dan alur kerj
 </tr>
 </table>
 
+---
+
 <div align="center">
 
-## Developer
-
-<a href="https://github.com/fareldev-hub"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fareldev-hub&theme=github_dark" alt="Profil GitHub fareldev-hub" width="350" /></a>
-<a href="https://github.com/fareldev-hub"><img src="https://streak-stats.demolab.com/?user=fareldev-hub&theme=github_dark&hide_border=true" alt="Streak GitHub fareldev-hub" width="350" /></a>
-
-</div>
+> Jika ini membantu, jangan lupa bagi starsnya yaa
