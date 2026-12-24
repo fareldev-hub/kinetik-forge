@@ -61,6 +61,4 @@ Demo aplikasi, presentasi produk, tampilan antarmuka yang menarik, dan alur kerj
 
 ---
 
-<div align="center">
-
-> Jika ini membantu, jangan lupa bagi starsnya yaa
+> Jika Kinetik Forge bermanfaat dan membantu proses kreatifmu, jangan lupa berikan ⭐ **Star** sebagai bentuk dukungan dan apresiasi agar proyek ini terus berkembang!

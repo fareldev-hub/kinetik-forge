@@ -97,21 +97,7 @@
         </div>
 
         <div class="results-showcase reveal">
-          <div class="custom-player" id="results-player">
-            <video id="results-video" src="vid/results.mp4" autoplay muted loop playsinline preload="metadata"></video>
-            <div class="player-controls">
-              <button class="player-btn" type="button" data-action="toggle" aria-label="Jeda video">
-                <i class="fa-solid fa-pause icon-pause" aria-hidden="true"></i>
-                <i class="fa-solid fa-play icon-play" aria-hidden="true"></i>
-              </button>
-              <input class="player-seek" type="range" min="0" max="1000" value="0" aria-label="Posisi video" />
-              <span class="player-time">0:00 / 0:00</span>
-              <button class="player-btn" type="button" data-action="mute" aria-label="Nyalakan suara">
-                <i class="fa-solid fa-volume-high icon-sound" aria-hidden="true"></i>
-                <i class="fa-solid fa-volume-xmark icon-muted" aria-hidden="true"></i>
-              </button>
-            </div>
-          </div>
+          <video class="results-video" src="vid/results.mp4" autoplay muted loop playsinline controls preload="metadata"></video>
         </div>
 
         <div class="cards-3">
