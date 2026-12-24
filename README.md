@@ -4,13 +4,11 @@
 
 # KINETIK FORGE
 
-**KREASI. GERAKAN. DAMPAK.**
-
 Ubah ide menjadi video promosi sinematik — tanpa harus memulai semuanya dari nol.
 
 <br/>
 
-[![Jelajahi Kinetik Forge](https://img.shields.io/badge/KLIK%20UNTUK%20JELAJAHI%20KINETIK%20FORGE-D5F45C?style=for-the-badge&logo=githubpages&logoColor=101510)](https://fareldev-hub.github.io/kinetik-forge/)
+[![Jelajahi Kinetik Forge](https://img.shields.io/badge/KLIK%20UNTUK%20UNDUH%20KINETIK%20FORGE-D5F45C?style=for-the-badge&logo=githubpages&logoColor=101510)](https://fareldev-hub.github.io/kinetik-forge/)
 
 <br/>
 
