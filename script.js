@@ -90,6 +90,101 @@
     });
   });
 
+  const shareBtn = document.getElementById("share-btn");
+  const copyLink = async (text) => {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(text);
+      return;
+    }
+    const area = document.createElement("textarea");
+    area.value = text;
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.appendChild(area);
+    area.select();
+    document.execCommand("copy");
+    area.remove();
+  };
+
+  shareBtn?.addEventListener("click", async () => {
+    const url = window.location.href;
+    const data = {
+      title: document.title,
+      text: document.querySelector('meta[name="description"]')?.content || "Kinetik Forge — skill Claude untuk video promosi",
+      url,
+    };
+
+    if (navigator.share) {
+      try {
+        await navigator.share(data);
+        return;
+      } catch (error) {
+        if (error?.name === "AbortError") return;
+      }
+    }
+
+    try {
+      await copyLink(url);
+      if (window.Swal) {
+        Swal.fire({
+          toast: true,
+          position: "top-end",
+          icon: "success",
+          title: "Tautan berhasil disalin!",
+          showConfirmButton: false,
+          timer: 2500,
+          timerProgressBar: true,
+        });
+      } else {
+        alert("Tautan berhasil disalin!");
+      }
+    } catch {
+      if (window.Swal) {
+        Swal.fire({
+          icon: "warning",
+          title: "Gagal menyalin",
+          text: "Silakan salin alamat halaman secara manual.",
+          confirmButtonColor: "#0A1210",
+        });
+      } else {
+        alert("Gagal menyalin, silakan salin URL secara manual.");
+      }
+    }
+  });
+
+  const resultsVideo = document.querySelector(".results-video");
+  const syncVideoRatio = () => {
+    if (!resultsVideo?.videoWidth || !resultsVideo?.videoHeight) return;
+    resultsVideo.style.setProperty("--ratio", (resultsVideo.videoWidth / resultsVideo.videoHeight).toFixed(4));
+  };
+  resultsVideo?.addEventListener("loadedmetadata", syncVideoRatio);
+  syncVideoRatio();
+
+  // Putar video bagian Manfaat saat terlihat, hentikan saat keluar layar.
+  if (resultsVideo && "IntersectionObserver" in window) {
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let resumeOnView = !prefersReducedMotion;
+
+    resultsVideo.addEventListener("play", () => { resumeOnView = true; });
+    resultsVideo.addEventListener("pause", (event) => {
+      if (event.isTrusted) resumeOnView = false;
+    });
+
+    const videoObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            if (resumeOnView) resultsVideo.play().catch(() => {});
+          } else if (!resultsVideo.paused) {
+            resultsVideo.pause();
+          }
+        });
+      },
+      { threshold: 0.25 }
+    );
+    videoObserver.observe(resultsVideo);
+  }
+
   const revealItems = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
     const revealObserver = new IntersectionObserver(
