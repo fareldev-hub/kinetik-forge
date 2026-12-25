@@ -11,7 +11,7 @@
   </p>
 
   <p style="max-width:600px; margin:20px auto; line-height:1.7;">
-Kinetik Forge adalah kumpulan **6 skill Claude** yang dirancang untuk membantu kreator membuat video motion graphic promosi dari awal hingga akhir.
+Kinetik Forge adalah kumpulan 6 skill Claude yang dirancang untuk membantu kreator membuat video motion graphic promosi dari awal hingga akhir.
 
 Mulai dari menyusun naskah yang berirama, membangun visual yang konsisten, mengembangkan animasi dinamis, hingga menghasilkan efek suara yang sinkron.
 
