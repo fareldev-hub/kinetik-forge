@@ -585,6 +585,47 @@ p { margin: 0 0 1rem; }
 }
 .style-studio .style-benefits li::before { color: var(--accent); }
 
+.skills-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.2rem; margin-top: 1.5rem; }
+.skill-card {
+  background: #0d0e16;
+  border: 1px solid #ffffff24;
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  transition: transform 0.25s var(--ease), border-color 0.25s;
+}
+.skill-card:hover { transform: translateY(-4px); border-color: var(--accent); }
+.skill-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #cde04a1a;
+  border: 1px solid #cde04a55;
+  color: var(--accent);
+  font-size: 1.15rem;
+  margin-bottom: 1rem;
+}
+.skill-card .kicker { color: var(--studio-accent); margin-bottom: 0.5rem; }
+.skill-card h3 { font-size: 1.35rem; margin-bottom: 0.55rem; }
+.skill-card > p:not(.kicker) { color: #b8bbda; font-size: 0.92rem; margin-bottom: 0; }
+.skill-card .style-benefits { border-color: #ffffff22; margin-top: 1.1rem; padding-top: 1rem; font-size: 0.86rem; }
+.skill-card .style-benefits li { color: #b8bbda; }
+.skill-card .style-benefits li::before { color: var(--accent); }
+.skills-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  margin: 1.5rem 0 0;
+  padding: 0.9rem 1.2rem;
+  border: 1px solid #cde04a44;
+  border-radius: 12px;
+  background: #cde04a10;
+  color: #d7d9ee;
+  font-size: 0.9rem;
+}
+.skills-note i { color: var(--accent); margin-top: 0.2rem; }
+
 .streak-band {
   background: #0d1117;
   color: #f2eee8;
@@ -693,6 +734,7 @@ p { margin: 0 0 1rem; }
   .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(240px, 0.8fr); }
   .cards-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .style-grid, .install-hero { grid-template-columns: 1fr; }
+  .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .workflow-detail { grid-template-columns: 1fr; }
   .wf-detail-meta { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; padding-top: 1rem; grid-template-columns: auto 1fr; align-items: baseline; }
   .wf-detail-meta .meta-title { margin-top: 0; }

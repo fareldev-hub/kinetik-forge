@@ -1,20 +1,36 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Kinetik Forge skills" />
   <meta name="theme-color" content="#F2EEE8" />
   <title>Kinetik Forge Skill</title>
-  <link rel="icon" type="image/svg+xml" href="icon-theme.svg" />
-  <link rel="apple-touch-icon" href="icon-theme.svg" />
+  <link rel="icon" type="image/svg+xml" href="assets/icon-theme.svg" />
+  <link rel="apple-touch-icon" href="assets/icon-theme.svg" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&family=Baloo+2:wght@500;600;700;800&family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&family=Baloo+2:wght@500;600;700;800&family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <style>
+    .skill-thumb {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      align-self: start;
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+  </style>
   <script>document.documentElement.classList.add("js");</script>
 </head>
+
 <body>
   <a class="skip-link" href="#utama">Lewati ke konten</a>
 
@@ -24,7 +40,8 @@
         <span class="brand-name">Kinetik<span> Forge</span></span>
       </a>
 
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Buka menu navigasi">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu"
+        aria-label="Buka menu navigasi">
         <span></span><span></span><span></span>
       </button>
 
@@ -32,7 +49,7 @@
         <a href="#manfaat">Manfaat</a>
         <a href="#pasang">Cara pasang</a>
         <a href="#bantuan">Alurnya</a>
-        <a href="#gaya">Pilih gaya</a>
+        <a href="#gaya">Skill</a>
         <a href="#repo">Repo</a>
       </nav>
     </div>
@@ -45,16 +62,21 @@
           <p class="kicker"><span class="dot" aria-hidden="true"></span> CLAUDE SKILLS</p>
           <h1 id="hero-title">Video promosi yang rapi,<br /><em>tanpa mulai dari nol.</em></h1>
           <p class="lead">
-            <strong>Kinetik Forge</strong> membantu Claude mengubah informasi singkat tentang produk Anda menjadi motion reel yang tertata, enak ditonton, dan siap dibagikan ke Reels atau TikTok.
+            <strong>Kinetik Forge</strong> adalah kumpulan 6 skill Claude untuk membuat video motion graphic promosi:
+            dari naskah berirama, visual yang rapi, sampai efek suara yang sinkron — siap dibagikan ke Reels atau
+            TikTok.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#pasang">Unduh skill <i class="fa-solid fa-download" aria-hidden="true"></i></a>
+            <a class="btn btn-primary" href="#pasang">Unduh skill <i class="fa-solid fa-download"
+                aria-hidden="true"></i></a>
             <a class="btn btn-ghost" href="#manfaat">Lihat manfaatnya</a>
-            <button class="btn btn-ghost" type="button" id="share-btn"><i class="fa-solid fa-share-nodes" aria-hidden="true"></i> Bagikan</button>
-            <a class="btn btn-ghost" href="https://github.com/fareldev-hub/kinetik-forge" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Kunjungi Repo</a>
+            <button class="btn btn-ghost" type="button" id="share-btn"><i class="fa-solid fa-share-nodes"
+                aria-hidden="true"></i> Bagikan</button>
+            <a class="btn btn-ghost" href="https://github.com/fareldev-hub/kinetik-forge" target="_blank"
+              rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Kunjungi Repo</a>
           </div>
           <ul class="hero-meta" aria-label="Ringkasan keunggulan">
-            <li><span>2</span> gaya siap pakai</li>
+            <li><span>6</span> skill siap pakai</li>
             <li><span>9:16</span> &amp; <span>16:9</span></li>
             <li>Cocok untuk <span>Reels &amp; TikTok</span></li>
           </ul>
@@ -63,8 +85,10 @@
         <div class="hero-visual reveal" aria-label="Ilustrasi hasil reel 9:16">
           <div class="reel-phone">
             <div class="reel-screen">
-              <div class="hud-corner tl"></div><div class="hud-corner tr"></div>
-              <div class="hud-corner bl"></div><div class="hud-corner br"></div>
+              <div class="hud-corner tl"></div>
+              <div class="hud-corner tr"></div>
+              <div class="hud-corner bl"></div>
+              <div class="hud-corner br"></div>
               <div class="reel-hud-top">KINETIK FORGE <span>REEL</span></div>
               <div class="reel-content">
                 <span class="reel-kicker">PEMBUKA</span>
@@ -83,9 +107,12 @@
       </div>
       <div class="ticker" aria-hidden="true">
         <div class="ticker-track">
-          <span>HEMAT WAKTU</span><i class="fa-solid fa-diamond" aria-hidden="true"></i><span>BUAT VIDEO</span><i class="fa-solid fa-diamond" aria-hidden="true"></i>
-          <span>VISUAL EFISIEN</span><i class="fa-solid fa-diamond" aria-hidden="true"></i><span>DESAIN RAPI</span><i class="fa-solid fa-diamond" aria-hidden="true"></i>
-          <span>HEMAT WAKTU</span><i class="fa-solid fa-diamond" aria-hidden="true"></i><span>CERITA LEBIH TERTATA</span><i class="fa-solid fa-diamond" aria-hidden="true"></i>
+          <span>HEMAT WAKTU</span><i class="fa-solid fa-diamond" aria-hidden="true"></i><span>BUAT VIDEO</span><i
+            class="fa-solid fa-diamond" aria-hidden="true"></i>
+          <span>VISUAL EFISIEN</span><i class="fa-solid fa-diamond" aria-hidden="true"></i><span>DESAIN RAPI</span><i
+            class="fa-solid fa-diamond" aria-hidden="true"></i>
+          <span>HEMAT WAKTU</span><i class="fa-solid fa-diamond" aria-hidden="true"></i><span>CERITA LEBIH
+            TERTATA</span><i class="fa-solid fa-diamond" aria-hidden="true"></i>
           <span>VISUAL KEREN</span><i class="fa-solid fa-diamond" aria-hidden="true"></i>
         </div>
       </div>
@@ -101,7 +128,8 @@
 
         <div class="results-showcase reveal">
           <div class="results-card">
-            <video class="results-video" src="vid/results.mp4" loop muted playsinline controls preload="metadata"></video>
+            <video class="results-video" src="vid/results.mp4" loop muted playsinline controls
+              preload="metadata"></video>
           </div>
         </div>
 
@@ -109,32 +137,38 @@
           <article class="card reveal">
             <span class="card-num">01</span>
             <h3>Hemat waktu</h3>
-            <p>Cukup ceritakan produk Anda. Claude yang mengatur urutan adegan, gaya, dan penyajiannya — tanpa bolak-balik mencoba dari nol.</p>
+            <p>Cukup ceritakan produk Anda. Claude yang mengatur urutan adegan, gaya, dan penyajiannya — tanpa
+              bolak-balik mencoba dari nol.</p>
           </article>
           <article class="card reveal">
             <span class="card-num">02</span>
             <h3>Pesan lebih mudah dicerna</h3>
-            <p>Satu ide per layar dan ritme yang teratur membuat penonton menangkap janji utama Anda dalam beberapa detik pertama.</p>
+            <p>Satu ide per layar dan ritme yang teratur membuat penonton menangkap janji utama Anda dalam beberapa
+              detik pertama.</p>
           </article>
           <article class="card reveal">
             <span class="card-num">03</span>
             <h3>Tampilan selalu konsisten</h3>
-            <p>Warna, tipografi, dan gerak sudah diselaraskan, jadi setiap video promosi tetap terasa seperti satu identitas brand.</p>
+            <p>Warna, tipografi, dan gerak sudah diselaraskan, jadi setiap video promosi tetap terasa seperti satu
+              identitas brand.</p>
           </article>
           <article class="card reveal">
             <span class="card-num">04</span>
-            <h3>Dua gaya sesuai kebutuhan</h3>
-            <p>Pesan lugas dengan angka bukti, atau demo aplikasi yang terasa hidup — pilih yang paling pas, atau biarkan Claude menyarankannya.</p>
+            <h3>Enam gaya sesuai kebutuhan</h3>
+            <p>Dari pesan lugas, demo aplikasi, sampai video lirik — pilih yang paling pas, atau biarkan Claude
+              menyarankannya.</p>
           </article>
           <article class="card reveal">
             <span class="card-num">05</span>
             <h3>Lebih aman dari kesalahan</h3>
-            <p>Angka karangan, teks terpotong, dan klaim yang tidak benar dicegah sejak penyusunan, sebelum video jadi.</p>
+            <p>Angka karangan, teks terpotong, dan klaim yang tidak benar dicegah sejak penyusunan, sebelum video jadi.
+            </p>
           </article>
           <article class="card reveal">
             <span class="card-num">06</span>
             <h3>Siap untuk berbagai rasio</h3>
-            <p>Hasil bisa disesuaikan untuk layar vertikal Reels/TikTok maupun format lebar, tanpa mengulang seluruh proses.</p>
+            <p>Hasil bisa disesuaikan untuk layar vertikal Reels/TikTok maupun format lebar, tanpa mengulang seluruh
+              proses.</p>
           </article>
         </div>
 
@@ -146,7 +180,8 @@
         <div class="section-head reveal">
           <p class="kicker">02 / CARA PASANG</p>
           <h2 id="pasang-title">Unduh paketnya, <em>pasang tanpa ribet</em></h2>
-          <p>Satu unduhan, lalu ikuti video panduan singkat di bawah ini. Berlaku untuk Claude Code maupun Claude.ai.</p>
+          <p>Satu unduhan, lalu ikuti video panduan singkat di bawah ini. Berlaku untuk Claude Code maupun Claude.ai.
+          </p>
         </div>
 
         <div class="install-hero reveal">
@@ -154,14 +189,16 @@
             <p class="kicker">PAKET SKILL · ZIP</p>
             <h3>Kinetik Forge</h3>
             <p>Siap dipasang sekali, lalu membantu Anda membuat video promosi kapan saja.</p>
-            <a class="btn btn-primary" href="kinetik-forge.zip" download="kinetik-forge.zip">Unduh ZIP <i class="fa-solid fa-download" aria-hidden="true"></i></a>
-            <p class="download-meta">24 KB · Claude Code &amp; Claude.ai</p>
+            <a class="btn btn-primary" href="kinetik-forge.zip" download="kinetik-forge.zip">Unduh ZIP <i
+                class="fa-solid fa-download" aria-hidden="true"></i></a>
+            <p class="download-meta">2,4 MB · Claude Code &amp; Claude.ai</p>
           </div>
 
           <figure class="video-card">
             <figcaption><span class="live-dot" aria-hidden="true"></span></figcaption>
             <video src="vid/howto.mp4" autoplay loop muted playsinline preload="metadata">
-              Browser Anda tidak mendukung pemutar video. <a href="vid/howto.mp4">Unduh videonya <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+              Browser Anda tidak mendukung pemutar video. <a href="vid/howto.mp4">Unduh videonya <i
+                  class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
             </video>
           </figure>
         </div>
@@ -171,28 +208,35 @@
             <span class="step-index">1</span>
             <div class="step-body">
               <h3>Unduh &amp; pasang</h3>
-              <p>Klik <strong>Unduh ZIP</strong>, lalu ikuti langkah di video: ekstrak ke folder skill Claude Code, atau unggah lewat halaman <a href="https://claude.ai/customize/skills" target="_blank" rel="noopener noreferrer">Skills di Claude.ai <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>.</p>
+              <p>Klik <strong>Unduh ZIP</strong>, lalu ikuti langkah di video: ekstrak keenam folder skill ke folder
+                skill Claude Code, atau unggah lewat halaman <a href="https://claude.ai/customize/skills"
+                  target="_blank" rel="noopener noreferrer">Skills di Claude.ai <i
+                    class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>.</p>
             </div>
           </li>
           <li class="step-item">
             <span class="step-index">2</span>
             <div class="step-body">
               <h3>Pastikan aktif</h3>
-              <p>Di Claude Code, ketik <code>/skills</code> untuk melihat daftar skill. Di Claude.ai, nyalakan skill di <strong>Your skills</strong>.</p>
+              <p>Di Claude Code, ketik <code>/skills</code> untuk melihat daftar skill. Di Claude.ai, nyalakan skill di
+                <strong>Your skills</strong>.</p>
             </div>
           </li>
           <li class="step-item">
             <span class="step-index">3</span>
             <div class="step-body">
               <h3>Minta videonya</h3>
-              <p>Ketik <code>/kinetik-forge</code> atau ceritakan produk Anda dengan bahasa sehari-hari — Claude akan memandu sampai video siap.</p>
+              <p>Ketik nama skill yang diinginkan, misalnya <code>/kinetik-editorial</code> atau
+                <code>/kinetik-studio</code> — atau ceritakan produk Anda dengan bahasa sehari-hari. Claude akan memandu
+                sampai video siap.</p>
             </div>
           </li>
         </ol>
 
         <div class="tab-note">
           <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
-          <p><strong>Catatan:</strong> pemrosesan video memerlukan Node.js dan <code>ffmpeg</code>. Claude akan membantu memandu bila keduanya belum tersedia.</p>
+          <p><strong>Catatan:</strong> pemrosesan video memerlukan Node.js dan <code>ffmpeg</code>. Claude akan membantu
+            memandu bila keduanya belum tersedia.</p>
         </div>
       </div>
     </section>
@@ -207,18 +251,24 @@
 
         <div class="workflow reveal">
           <div class="workflow-nav" role="tablist" aria-label="Tahapan penggunaan">
-            <button class="wf-btn is-active" type="button" role="tab" aria-selected="true" data-step="0"><span>01</span> Cerita singkat</button>
-            <button class="wf-btn" type="button" role="tab" aria-selected="false" data-step="1"><span>02</span> Naskah teratur</button>
-            <button class="wf-btn" type="button" role="tab" aria-selected="false" data-step="2"><span>03</span> Gaya yang pas</button>
-            <button class="wf-btn" type="button" role="tab" aria-selected="false" data-step="3"><span>04</span> Cek tampilan</button>
-            <button class="wf-btn" type="button" role="tab" aria-selected="false" data-step="4"><span>05</span> Siap dibagikan</button>
+            <button class="wf-btn is-active" type="button" role="tab" aria-selected="true" data-step="0"><span>01</span>
+              Cerita singkat</button>
+            <button class="wf-btn" type="button" role="tab" aria-selected="false" data-step="1"><span>02</span> Naskah
+              teratur</button>
+            <button class="wf-btn" type="button" role="tab" aria-selected="false" data-step="2"><span>03</span> Gaya
+              yang pas</button>
+            <button class="wf-btn" type="button" role="tab" aria-selected="false" data-step="3"><span>04</span> Cek
+              tampilan</button>
+            <button class="wf-btn" type="button" role="tab" aria-selected="false" data-step="4"><span>05</span> Siap
+              dibagikan</button>
           </div>
 
           <div class="workflow-detail" role="tabpanel">
             <div class="wf-detail-copy">
               <span class="wf-label">TAHAP 01 / 05</span>
               <h3>Cerita singkat</h3>
-              <p>Claude hanya menanyakan yang belum diketahui: nama brand, masalah audiens, janji utama, bukti nyata, ajakan, dan rasio layar. Anda tidak perlu menulis brief panjang atau paham istilah produksi.</p>
+              <p>Claude hanya menanyakan yang belum diketahui: nama brand, masalah audiens, janji utama, bukti nyata,
+                ajakan, dan rasio layar. Anda tidak perlu menulis brief panjang atau paham istilah produksi.</p>
             </div>
             <div class="wf-detail-meta">
               <p class="meta-title">YANG ANDA DAPAT</p>
@@ -232,50 +282,66 @@
     <section class="section section-dark" id="gaya" aria-labelledby="gaya-title">
       <div class="container">
         <div class="section-head reveal">
-          <p class="kicker">04 / PILIH GAYA</p>
-          <h2 id="gaya-title">Tampilan yang <em>mengikuti produk Anda</em></h2>
-          <p>Dua gaya yang sudah teruji, dipilih langsung atau disarankan otomatis sesuai yang Anda promosikan.</p>
+          <p class="kicker">04 / SKILL YANG TERSEDIA</p>
+          <h2 id="gaya-title">Enam skill, <em>satu tujuan</em></h2>
+          <p>Dari iklan jasa, demo aplikasi, cerita chat, explainer edukasi, video lirik, hingga iklan morph UI — pilih
+            yang paling sesuai, atau biarkan Claude menyarankannya.</p>
         </div>
 
         <div class="style-grid">
           <article class="style-card style-editorial reveal">
-            <div class="mockup mockup-editorial" aria-hidden="true">
-              <div class="mc-corner tl"></div><div class="mc-corner tr"></div>
-              <span class="mc-kicker">EDITORIAL · 9:16</span>
-              <strong>Deadline</strong>
-              <div class="mc-mark">Kerja beres, sebelum waktunya habis.</div>
-              <div class="mc-chips"><span>Tugas A</span><span>Laporan B</span></div>
-              <span class="mc-bar"></span>
-            </div>
+            <img class="skill-thumb" src="assets/thumbnail-editorial.png" alt="Contoh tampilan skill Editorial"
+              width="1920" height="1080" loading="lazy" />
             <div class="style-body">
-              <p class="kicker">GAYA 01</p>
+              <p class="kicker">SKILL 01</p>
               <h3>Editorial</h3>
               <p>Untuk jasa dan layanan yang ingin menyampaikan pesan lugas dengan cepat dan meyakinkan.</p>
-              <ul class="style-benefits">
-                <li>Pesan singkat yang langsung tertangkap</li>
-                <li>Ruang untuk angka bukti yang nyata</li>
-                <li>Tipografi tegas dengan aksen krem &amp; lime</li>
-              </ul>
             </div>
           </article>
 
           <article class="style-card style-studio reveal">
-            <div class="mockup mockup-studio" aria-hidden="true">
-              <div class="mc-search"><span>K</span><i class="mc-caret"></i></div>
-              <div class="mc-folders"><span></span><span></span><span></span></div>
-              <div class="mc-cursor">Kamu <i class="fa-solid fa-hand-pointer" aria-hidden="true"></i></div>
-              <div class="mc-iris"></div>
-            </div>
+            <img class="skill-thumb" src="assets/thumbnail-studio.png" alt="Contoh tampilan skill Studio" width="1920"
+              height="1080" loading="lazy" />
             <div class="style-body">
-              <p class="kicker">GAYA 02</p>
+              <p class="kicker">SKILL 02</p>
               <h3>Studio</h3>
-              <p>Untuk aplikasi, produk digital, dan studio kreatif yang ingin memperlihatkan produknya sedang dipakai.</p>
-              <ul class="style-benefits">
-                <li>Penonton diajak melihat alur produk</li>
-                <li>Demo pencarian, klik, folder, dan menu</li>
-                <li>Transisi halus yang menjaga fokus</li>
-              </ul>
+              <p>Untuk aplikasi, produk digital, dan studio kreatif yang ingin memperlihatkan produknya sedang dipakai.
+              </p>
             </div>
+          </article>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <img class="skill-thumb" src="assets/thumbnail-chat.png" alt="Contoh tampilan skill Chat" width="1920"
+              height="1080" loading="lazy" />
+            <p class="kicker">SKILL 03</p>
+            <h3>Chat</h3>
+            <p>Simulasi percakapan yang terasa hidup: notifikasi, obrolan, ajakan bergabung, dan panggilan.</p>
+          </article>
+
+          <article class="skill-card reveal">
+            <img class="skill-thumb" src="assets/thumbnail-education.png" alt="Contoh tampilan skill Education"
+              width="1920" height="1080" loading="lazy" />
+            <p class="kicker">SKILL 04</p>
+            <h3>Education</h3>
+            <p>Explainer edukasi yang bikin penasaran: daftar bernomor, kartu demo 2D, dan objek 3D.</p>
+          </article>
+
+          <article class="skill-card reveal">
+            <img class="skill-thumb" src="assets/thumbnail-lyric.png" alt="Contoh tampilan skill Lyric" width="1920"
+              height="1080" loading="lazy" />
+            <p class="kicker">SKILL 05</p>
+            <h3>Lyric</h3>
+            <p>Video lirik sinematik yang mengikuti lagu, kata demi kata, dengan panel 3D dan transisi kamera.</p>
+          </article>
+
+          <article class="skill-card reveal">
+            <img class="skill-thumb" src="assets/thumbnail-morph.png" alt="Contoh tampilan skill Morph" width="1920"
+              height="1080" loading="lazy" />
+            <p class="kicker">SKILL 06</p>
+            <h3>Morph</h3>
+            <p>Iklan aplikasi bergaya morph UI gelap yang menonjolkan metrik, tombol, dan transisi antar-bentuk.</p>
           </article>
         </div>
       </div>
@@ -294,13 +360,17 @@
             <span class="repo-icon" aria-hidden="true"><i class="fa-brands fa-github"></i></span>
             <div>
               <p class="repo-label">REPOSITORY PUBLIK</p>
-              <a class="repo-url" href="https://github.com/fareldev-hub/kinetik-forge" target="_blank" rel="noopener noreferrer">github.com/fareldev-hub/kinetik-forge</a>
-              <p class="repo-desc">Lihat isi skill, riwayat perubahan, lisensi, dan cara memasangnya langsung dari sumbernya. Ada pertanyaan atau masukan? Buka issue di repo.</p>
+              <a class="repo-url" href="https://github.com/fareldev-hub/kinetik-forge" target="_blank"
+                rel="noopener noreferrer">github.com/fareldev-hub/kinetik-forge</a>
+              <p class="repo-desc">Lihat isi skill, riwayat perubahan, lisensi, dan cara memasangnya langsung dari
+                sumbernya. Ada pertanyaan atau masukan? Buka issue di repo.</p>
             </div>
           </div>
           <div class="repo-actions">
-            <a class="btn btn-primary" href="https://github.com/fareldev-hub/kinetik-forge" target="_blank" rel="noopener noreferrer">
-              <i class="fa-brands fa-github" aria-hidden="true"></i> Kunjungi Repo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            <a class="btn btn-primary" href="https://github.com/fareldev-hub/kinetik-forge" target="_blank"
+              rel="noopener noreferrer">
+              <i class="fa-brands fa-github" aria-hidden="true"></i> Kunjungi Repo <i
+                class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
             </a>
             <ul class="repo-meta" aria-label="Info repository">
               <li><i class="fa-solid fa-code-branch" aria-hidden="true"></i> Terbuka</li>
@@ -315,7 +385,7 @@
     <section class="streak-band" aria-labelledby="dev-title">
       <div class="container reveal">
         <div class="dev-card">
-          <img class="dev-avatar" src="icon-theme.svg" alt="" width="64" height="64" />
+          <img class="dev-avatar" src="assets/icon-theme.svg" alt="" width="64" height="64" />
           <p class="kicker" id="dev-title">DEVELOPER</p>
           <h2 class="dev-name">Farel Alfareza</h2>
           <a class="btn btn-primary" href="https://fareldev.biz.id/" target="_blank" rel="noopener noreferrer">
@@ -331,10 +401,12 @@
     <div class="container footer-inner">
       <div>
         <a class="brand" href="#top">
-          <img class="brand-mark" src="icon-theme.svg" alt="" width="38" height="38" />
-          <span class="brand-name">Kinetik<span>Forge</span></span>
+          <img class="brand-mark" src="assets/icon-theme.svg" alt="" width="38" height="38" />
+          <span class="brand-name">Kinetik<span> Forge</span></span>
         </a>
-        <p>© 2026 Farel Alfareza · Dibagikan gratis, dilarang diperjualbelikan termasuk setelah dimodifikasi. <a href="LICENSE.md">Baca lisensi <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></p>
+        <p>© 2026 Farel Alfareza · Dibagikan gratis, dilarang diperjualbelikan termasuk setelah dimodifikasi. <a
+            href="LICENSE.md">Baca lisensi <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        </p>
       </div>
       <a class="to-top" href="#top">Kembali ke atas <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
     </div>
@@ -343,4 +415,5 @@
   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
   <script src="script.js"></script>
 </body>
+
 </html>

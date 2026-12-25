@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024">
-  <defs><filter id="s" x="-30%" y="-30%" width="170%" height="170%"><feDropShadow dx="10" dy="16" stdDeviation="10" flood-color="#000" flood-opacity=".45"/></filter></defs>
-  <rect width="512" height="512" rx="116" fill="#0A1210"/>
-  <g transform="translate(10 0)" filter="url(#s)">
-    <path d="M70 196H126M48 256H126M82 316H126" stroke="#CDE04A" stroke-width="26" stroke-linecap="round"/>
-    <rect x="160" y="112" width="72" height="288" rx="22" fill="#F2EEE8"/>
-    <path d="M252 256L364 118Q370 112 379 112H434Q448 112 439 123L332 256L439 389Q448 400 434 400H379Q370 400 364 394Z" fill="#CDE04A"/>
-  </g>
-</svg>
