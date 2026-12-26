@@ -1,0 +1,17 @@
+{
+  "name": "kinetik-lyric-video",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE.md",
+  "scripts": { "sfx": "node scripts/buat_sfx.mjs", "dev": "remotion studio", "render": "remotion render Lyric916 out.mp4" },
+  "dependencies": {
+    "remotion": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/media": "4.0.551",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "@fontsource/playfair-display": "^5",
+    "@fontsource/cormorant-garamond": "^5",
+    "@fontsource/space-mono": "^5"
+  },
+  "devDependencies": { "typescript": "^5", "@types/react": "^19" }
+}

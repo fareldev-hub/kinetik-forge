@@ -48,8 +48,8 @@ kinetik-forge menyediakan beberapa gaya yang bisa langsung di gunakan pada list 
     <img src="assets/thumbnail-editorial.png" width="200" alt="Editorial">
   </li>
   <li>
-    <strong>Lyric</strong><br>
-    <img src="assets/thumbnail-lyric.png" width="200" alt="Lyric">
+    <strong>Lyric 3D</strong><br>
+    <img src="assets/thumbnail-lyric.png" width="200" alt="Lyric 3D">
   </li>
   <li>
     <strong>Morph</strong><br>
